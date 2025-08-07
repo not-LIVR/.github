@@ -2,9 +2,9 @@
 
 *The playground for LIVR’s newest recruits*
 
-We’re a handful of freshly‑minted engineers at LIVR.
-Our wizard‑senior holding the key to the vault is out healing up.
-We spun up this GitHub organisation to keep code synced and learning.
+We’re a handful of freshly‑minted engineers at LIVR. </br>
+Our wizard‑senior holding the key to the vault is out healing up. </br>
+We spun up this GitHub organisation to keep code synced and learning. </br>
 
 ## Notes
 
